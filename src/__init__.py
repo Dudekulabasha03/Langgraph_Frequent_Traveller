@@ -1,0 +1,1 @@
+# Frequent Traveller AI Agent - Structured version

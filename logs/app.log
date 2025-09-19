@@ -1,0 +1,86 @@
+2025-09-19 23:32:12,502 - __main__ - INFO - Initializing Frequent_Traveller v2.0.0
+2025-09-19 23:32:12,503 - __main__ - INFO - ✅ Tavily API key configured
+2025-09-19 23:32:12,503 - __main__ - INFO - ✅ AI model configured: gemma2:9b
+2025-09-19 23:32:12,503 - __main__ - INFO - ✅ All prerequisites met
+2025-09-19 23:32:12,503 - src.tools.tools - INFO - Travel tools manager initialized
+2025-09-19 23:32:12,532 - src.agent.react_agent - INFO - ReAct Travel Agent initialized with gemma2:9b
+2025-09-19 23:32:12,532 - __main__ - INFO - ReAct agent initialized successfully
+2025-09-19 23:32:12,532 - src.ui.interface - INFO - Travel UI initialized
+2025-09-19 23:32:12,532 - __main__ - INFO - UI initialized successfully
+2025-09-19 23:32:12,756 - httpx - INFO - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-09-19 23:32:12,766 - httpx - INFO - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-09-19 23:32:13,640 - httpx - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-09-19 23:32:13,751 - httpx - INFO - HTTP Request: GET https://api.gradio.app/v3/tunnel-request "HTTP/1.1 200 OK"
+2025-09-19 23:32:32,706 - src.agent.react_agent - INFO - Currency conversion processed
+2025-09-19 23:32:35,942 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-19 23:32:38,630 - src.agent.react_agent - INFO - Chat completed for query: Convert 100 USD to EUR...
+2025-09-19 23:32:38,631 - __main__ - INFO - Chat processed successfully for: Convert 100 USD to EUR...
+2025-09-19 23:32:49,599 - src.tools.tools - INFO - Search completed for query: Is it cold in Tokyo right now? What clothes should I pack?
+2025-09-19 23:32:49,599 - src.agent.react_agent - INFO - Search executed for: Is it cold in Tokyo right now? What clothes should I pack?
+2025-09-19 23:32:49,603 - src.tools.tools - INFO - Clothing recommendation generated for: 🔍 **Search Results:**
+
+**1. WHAT TO PACK FOR JAPAN: MONTH BY MONTH**
+-3-4 shirts (a mix of long or short sleeved shirts) – more if you haven’t booked accommodation that has an on-site coin laundry  
+-3-4 pairs of shorts...
+Source: https://www.thetokyochapter.com/what-to-pack-month-by-month/
+
+**2. Japan Weather in September 2025: Cool Autumn & Typhoons**
+| Sapporo | 23°C / 73.4°F | 15°C / 59°F | 05:13 / 17:47 | 69 |
+| Sendai | 24°C / 75.2°F | 18°C / 64.4°F | 05:18 / 17:46 | 80 |
+| Takayama | 26°C / 78....
+Source: https://www.agatetravel.com/japan/weather-in-september.html
+
+**3. Tokyo weather in September 2025 - Weather25.com**
+The weather in Tokyo in September is hot. The average temperatures are between 21°C and 27°C.
+
+You can expect rain for roughly half of the month of Se...
+Source: https://www.weather25.com/asia/japan/tokyo?page=month&month=September
+
+
+2025-09-19 23:32:49,604 - src.agent.react_agent - INFO - Clothing recommendations generated
+2025-09-19 23:32:52,037 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-19 23:33:03,208 - src.agent.react_agent - INFO - Chat completed for query: Is it cold in Tokyo right now? What clothes should...
+2025-09-19 23:33:03,208 - __main__ - INFO - Chat processed successfully for: Is it cold in Tokyo right now?...
+2025-09-19 23:35:21,275 - __main__ - INFO - Initializing Frequent_Traveller v2.0.0
+2025-09-19 23:35:21,276 - __main__ - INFO - ✅ Tavily API key configured
+2025-09-19 23:35:21,276 - __main__ - INFO - ✅ AI model configured: gemma2:9b
+2025-09-19 23:35:21,276 - __main__ - INFO - ✅ All prerequisites met
+2025-09-19 23:35:21,276 - src.tools.tools - INFO - Travel tools manager initialized
+2025-09-19 23:35:21,306 - src.agent.react_agent - INFO - ReAct Travel Agent initialized with gemma2:9b
+2025-09-19 23:35:21,306 - __main__ - INFO - ReAct agent initialized successfully
+2025-09-19 23:35:21,306 - src.ui.interface - INFO - Travel UI initialized
+2025-09-19 23:35:21,306 - __main__ - INFO - UI initialized successfully
+2025-09-19 23:35:21,529 - httpx - INFO - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-09-19 23:35:21,538 - httpx - INFO - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-09-19 23:35:22,439 - httpx - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-09-19 23:35:22,545 - httpx - INFO - HTTP Request: GET https://api.gradio.app/v3/tunnel-request "HTTP/1.1 200 OK"
+2025-09-19 23:35:53,725 - src.tools.tools - INFO - Search completed for query: What's the weather in Paris and what should I wear?
+2025-09-19 23:35:53,725 - src.agent.react_agent - INFO - Search executed for: What's the weather in Paris and what should I wear?
+2025-09-19 23:35:53,727 - src.tools.tools - INFO - Clothing recommendation generated for: 🔍 **Search Results:**
+
+**1. Weather Paris in September 2025: Temperature & Climate**
+In Paris, September temperatures present a pleasant climate that many find ideal for visiting the city's numerous attractions. The average temperature...
+Source: https://en.climate-data.org/europe/france/ile-de-france/paris-44/t/september-9/
+
+**2. Weather in Paris and Ile-de-France today, this Friday September 19 ...**
+A changeable weather pattern characterizes the week of September 15 to 21, 2025 in Paris and the Ile-de-France region. After a rainy and windy Monday,...
+Source: https://www.sortiraparis.com/en/news/in-paris/articles/219977-weather-in-paris-and-ile-de-france-today-this-and-tomorrow
+
+**3. Paris weather in September 2025 - Weather25.com**
+The average weather in Paris in September
+
+The temperatures in Paris in September are comfortable with low of 13°C and and high up to 22°C.
+
+You can e...
+Source: https://www.weather25.com/europe/france/ile-de-france/paris?page=month&month=September
+
+
+2025-09-19 23:35:53,729 - src.agent.react_agent - INFO - Clothing recommendations generated
+2025-09-19 23:35:55,964 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-19 23:36:06,366 - src.agent.react_agent - INFO - Chat completed for query: What's the weather in Paris and what should I wear...
+2025-09-19 23:36:06,366 - __main__ - INFO - Chat processed successfully for: What's the weather in Paris an...
+2025-09-19 23:36:11,072 - src.tools.tools - INFO - Travel tips generated for: visit
+2025-09-19 23:36:11,072 - src.agent.react_agent - INFO - Travel tips generated for: visit
+2025-09-19 23:36:12,338 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-19 23:36:19,449 - src.agent.react_agent - INFO - Chat completed for query: What's the best time to visit Thailand?...
+2025-09-19 23:36:19,450 - __main__ - INFO - Chat processed successfully for: What's the best time to visit ...
